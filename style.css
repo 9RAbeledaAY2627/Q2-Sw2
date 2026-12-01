@@ -1,0 +1,18 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+  border-radius: 10px;
+}
+
+th {
+  width: 35%;
+}
+
+
+.hero-section {
+  background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCWK6lc9KcOlj28LbijG6br-ZEdxuQzfemu0g1u8eXPQ&s") no-repeat center center / cover;
+  min-height: 85vh;
+  padding: 40px 15px;
+}

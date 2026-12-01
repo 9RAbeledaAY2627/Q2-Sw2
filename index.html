@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q2 Seatwork 2</title>
+   <link rel="stylesheet" type="text/css" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+
+
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</head>
+<body class="bg-light">
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+  <img src="https://storage.googleapis.com/oa_disk001/obgreenhills/65/documents/1768434887-159.png?GoogleAccessId=bucket-service-account%40orangeapps-v2-school.iam.gserviceaccount.com&Expires=1796100718&Signature=ccIBb9RDH%2Br%2BsjfO2yHZcBaRjk0EkKsfDPz9iCIl%2BDpVy2SnJO9UXqvK76PQlenVE25y55KDhJqnjI1IGlMFVOdE%2FKuBTHt3WndSooEAEhJWt2RkwX%2FRJesCqhip7i8K8In8Zp0Yy%2FA4mhb8aqtzqEklBH2o0qs5yhdryC4I59phJSOmEjRJRvMdJrkmJQRLf1PjvE2Ffw%2Bjj0VAFApNgSNhPF1g7Sqjl%2BLbv%2Br70NihXrDUbJi7W0SKNA2HSuzN66TSCYZofCFlV6%2BsqHm1HYWe0Ka5zvvHBqmStsSm6n6Ni%2F%2FdGj%2FexVFe2iWVoXvft0FA5jW%2BJZWlLHQHh1F6Gg%3D%3D" alt="OB Montessori Center Logo" width="32" height="32" class="me-2">
+</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Enroll</a></li>
+          <li class="nav-item"><a class="nav-link active" href="#">Contact Us</a></li>
+        </ul>
+        <a href="#contact-form" class="btn btn-outline-light btn-sm">Get Started</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Header -->
+  <header class="text-center py-5 bg-white border-bottom">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Get in Touch</h1>
+      <p class="lead text-muted">We'd love to hear from you! Send us a message using the form below.</p>
+    </div>
+  </header>
+
+  <!-- Main Content: Form & Contact Info Table -->
+  <main class="container my-5" id="contact-form">
+    <div class="row g-4">
+      
+      <!-- Left Column: Contact Form -->
+      <div class="col-md-7">
+        <div class="card shadow-sm p-4">
+          <h2 class="h4 mb-3">Send Us a Message</h2>
+          <form>
+            <div class="row mb-3">
+              <div class="col">
+                <label for="firstName" class="form-label">First Name *</label>
+                <input type="text" class="form-control" id="firstName" required>
+              </div>
+              <div class="col">
+                <label for="lastName" class="form-label">Last Name *</label>
+                <input type="text" class="form-control" id="lastName" required>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label for="emailAddress" class="form-label">Email Address *</label>
+              <input type="email" class="form-control" id="emailAddress" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="subject" class="form-label">Subject</label>
+              <select class="form-select form-control" id="subject">
+                <option selected disabled>Subject Dropdown...</option>
+                <option value="admissions">Admissions & Enrollment</option>
+                <option value="academics">Academics</option>
+                <option value="general">General Inquiry</option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="4" placeholder="Your message here..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">Send Message</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Right Column: Contact Info Table -->
+      <div class="col-md-5">
+        <div class="card shadow-sm p-4">
+          <h2 class="h4 mb-3">Contact Info</h2>
+          <table class="table table-striped table-bordered">
+            <tbody>
+              <tr>
+                <th>Office Address:</th>
+                <td>3 Eisenhower St., Bgy. Greenhills, San Juan City, Metro Manila, Philippines</td>
+              </tr>
+              <tr>
+                <th>Phone:</th>
+                <td>+63 2 8722 9720 to 26</td>
+              </tr>
+              <tr>
+                <th>Email:</th>
+                <td>info@obmontessori.edu.ph</td>
+              </tr>
+              <tr>
+                <th>Working Hours:</th>
+                <td>Mon - Fri: 8:00 AM - 4:00 PM</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <div class="container">
+      <small> 2026 OB Montessori Center. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
